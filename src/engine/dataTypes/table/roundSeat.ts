@@ -4,9 +4,9 @@ import {
   type CardId,
   checkCardNotHidden,
   type HandCard,
-} from '#engine/dataTypes/cards/card.ts';
-import type { PlayerId } from '#engine/dataTypes/playerState/player.ts';
-import { ErrorCode, lookup, type Result } from '#engine/result.ts';
+} from '#engine/dataTypes/cards/card.js';
+import type { PlayerId } from '#engine/dataTypes/playerState/player.js';
+import { ErrorCode, lookup, type Result } from '#engine/result.js';
 
 // The part of a player that ends with the round. The players outlive a round,
 // and so does the penalty score that each of them carries.

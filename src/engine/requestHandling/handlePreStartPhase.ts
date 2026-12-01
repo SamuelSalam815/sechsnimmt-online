@@ -1,11 +1,11 @@
-import { checkGameStart } from '#engine/dataTypes/game/gameRules.ts';
-import { createPlayers } from '#engine/dataTypes/playerState/player.ts';
-import { dealRound } from '#engine/dataTypes/table/roundLifecycle.ts';
-import { startGame } from '#engine/reducers/gameSlice.ts';
-import type { PhaseHandlingResult } from '#engine/requestHandling/phaseHandlingResult.ts';
-import type { GameRequest } from '#engine/requests/gameRequest.ts';
-import { RequestType } from '#engine/requests/requestType.ts';
-import { ErrorCode } from '#engine/result.ts';
+import { checkGameStart } from '#engine/dataTypes/game/gameRules.js';
+import { createPlayers } from '#engine/dataTypes/playerState/player.js';
+import { dealRound } from '#engine/dataTypes/table/roundLifecycle.js';
+import { startGame } from '#engine/reducers/gameSlice.js';
+import type { PhaseHandlingResult } from '#engine/requestHandling/phaseHandlingResult.js';
+import type { GameRequest } from '#engine/requests/gameRequest.js';
+import { RequestType } from '#engine/requests/requestType.js';
+import { ErrorCode } from '#engine/result.js';
 
 export function handlePreStartPhase(request: GameRequest): PhaseHandlingResult {
   if (request.type === RequestType.StartGame) {

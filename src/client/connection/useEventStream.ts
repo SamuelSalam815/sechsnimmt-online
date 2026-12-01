@@ -1,14 +1,14 @@
 import { useEffect } from 'react';
-import { endSession } from '#client/connection/savedSession.ts';
+import { endSession } from '#client/connection/savedSession.js';
 import {
   gameActionsReceived,
   roomViewReceived,
   selectSessionUnknown,
   streamOpened,
-} from '#client/store/clientStore.ts';
-import { useAppDispatch, useAppSelector } from '#client/store/hooks.ts';
-import type { AppliedAction } from '#engine/reducers/history.ts';
-import type { RoomView } from '#server/roomStore/roomSlice.ts';
+} from '#client/store/clientStore.js';
+import { useAppDispatch, useAppSelector } from '#client/store/hooks.js';
+import type { AppliedAction } from '#engine/reducers/history.js';
+import type { RoomView } from '#server/roomStore/roomSlice.js';
 
 export function useEventStream(clientToken: string | undefined) {
   const dispatch = useAppDispatch();

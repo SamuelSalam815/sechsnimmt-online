@@ -1,11 +1,11 @@
 import { describe, expect, test } from 'vitest';
-import { STANDARD_GAME_RULES } from '#engine/dataTypes/game/gameRules.ts';
+import { STANDARD_GAME_RULES } from '#engine/dataTypes/game/gameRules.js';
 import {
   GamePhase,
   type RoundGameState,
-} from '#engine/dataTypes/game/gameState.ts';
-import type { PlayerId } from '#engine/dataTypes/playerState/player.ts';
-import { createRound } from '#engine/dataTypes/table/roundLifecycle.ts';
+} from '#engine/dataTypes/game/gameState.js';
+import type { PlayerId } from '#engine/dataTypes/playerState/player.js';
+import { createRound } from '#engine/dataTypes/table/roundLifecycle.js';
 import {
   awaitCardPick,
   awaitRowPick,
@@ -15,14 +15,14 @@ import {
   placeCard,
   revealPickedCards,
   takeRow,
-} from '#engine/reducers/gameSlice.ts';
+} from '#engine/reducers/gameSlice.js';
 import {
   resolveReveal,
   resolveRowPick,
-} from '#engine/requestHandling/resolveReveal.ts';
-import { cardOf, placementOf, rowOf, seatOf } from '#testSupport/cards.ts';
-import { applyActionsCheckingInvariants } from '#testSupport/gameStateInvariants.ts';
-import { playersOf, roundGameStateOf } from '#testSupport/gameStates.ts';
+} from '#engine/requestHandling/resolveReveal.js';
+import { cardOf, placementOf, rowOf, seatOf } from '#testSupport/cards.js';
+import { applyActionsCheckingInvariants } from '#testSupport/gameStateInvariants.js';
+import { playersOf, roundGameStateOf } from '#testSupport/gameStates.js';
 
 // Each player picks the one card named here. Ada also holds the cards of
 // handOfAda, so the round goes on after the reveal.

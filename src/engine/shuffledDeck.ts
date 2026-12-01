@@ -1,5 +1,5 @@
-import { createCards } from '#engine/dataTypes/cards/card.ts';
-import { type Deck, getDeckFaceValues } from '#engine/dataTypes/cards/deck.ts';
+import { createCards } from '#engine/dataTypes/cards/card.js';
+import { type Deck, getDeckFaceValues } from '#engine/dataTypes/cards/deck.js';
 
 // Impure, because the shuffle uses random numbers. The rest of the engine is
 // pure, so the deck reaches it as data. See docs/game-flow-architecture.md.

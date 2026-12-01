@@ -1,12 +1,12 @@
 import { expect, test } from 'vitest';
-import type { Card, CardId } from '#engine/dataTypes/cards/card.ts';
+import type { Card, CardId } from '#engine/dataTypes/cards/card.js';
 import {
   GamePhase,
   type RoundGameState,
-} from '#engine/dataTypes/game/gameState.ts';
-import { INITIAL_GAME_STATE_VERSION } from '#engine/dataTypes/game/gameStateVersion.ts';
-import type { PlayerId } from '#engine/dataTypes/playerState/player.ts';
-import { createRound } from '#engine/dataTypes/table/roundLifecycle.ts';
+} from '#engine/dataTypes/game/gameState.js';
+import { INITIAL_GAME_STATE_VERSION } from '#engine/dataTypes/game/gameStateVersion.js';
+import type { PlayerId } from '#engine/dataTypes/playerState/player.js';
+import { createRound } from '#engine/dataTypes/table/roundLifecycle.js';
 import {
   abandonGame,
   endGame,
@@ -15,16 +15,16 @@ import {
   placeCard,
   revealPickedCards,
   unpickCard,
-} from '#engine/reducers/gameSlice.ts';
-import { handleCardPickPhase } from '#engine/requestHandling/handleCardPickPhase.ts';
-import type { PhaseHandlingResult } from '#engine/requestHandling/phaseHandlingResult.ts';
-import type { GameRequest } from '#engine/requests/gameRequest.ts';
-import { RequestType } from '#engine/requests/requestType.ts';
-import { ErrorCode } from '#engine/result.ts';
-import { cardOf, placementOf, rowOf, seatOf } from '#testSupport/cards.ts';
-import { applyActionsCheckingInvariants } from '#testSupport/gameStateInvariants.ts';
-import { playersOf, roundGameStateOf } from '#testSupport/gameStates.ts';
-import { abandonRequest, startGameRequest } from '#testSupport/requests.ts';
+} from '#engine/reducers/gameSlice.js';
+import { handleCardPickPhase } from '#engine/requestHandling/handleCardPickPhase.js';
+import type { PhaseHandlingResult } from '#engine/requestHandling/phaseHandlingResult.js';
+import type { GameRequest } from '#engine/requests/gameRequest.js';
+import { RequestType } from '#engine/requests/requestType.js';
+import { ErrorCode } from '#engine/result.js';
+import { cardOf, placementOf, rowOf, seatOf } from '#testSupport/cards.js';
+import { applyActionsCheckingInvariants } from '#testSupport/gameStateInvariants.js';
+import { playersOf, roundGameStateOf } from '#testSupport/gameStates.js';
+import { abandonRequest, startGameRequest } from '#testSupport/requests.js';
 
 // The actions of an accepted request also run, with the invariant check after
 // each of them.

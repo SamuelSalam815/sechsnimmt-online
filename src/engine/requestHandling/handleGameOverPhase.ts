@@ -1,6 +1,6 @@
-import type { PhaseHandlingResult } from '#engine/requestHandling/phaseHandlingResult.ts';
-import type { GameRequest } from '#engine/requests/gameRequest.ts';
-import { ErrorCode } from '#engine/result.ts';
+import type { PhaseHandlingResult } from '#engine/requestHandling/phaseHandlingResult.js';
+import type { GameRequest } from '#engine/requests/gameRequest.js';
+import { ErrorCode } from '#engine/result.js';
 
 export function handleGameOverPhase(request: GameRequest): PhaseHandlingResult {
   return {

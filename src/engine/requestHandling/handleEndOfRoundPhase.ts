@@ -1,12 +1,12 @@
-import type { RoundGameState } from '#engine/dataTypes/game/gameState.ts';
-import { findPlayer } from '#engine/dataTypes/playerState/player.ts';
-import { dealRound } from '#engine/dataTypes/table/roundLifecycle.ts';
-import { startRound } from '#engine/reducers/gameSlice.ts';
-import type { PhaseHandlingResult } from '#engine/requestHandling/phaseHandlingResult.ts';
-import { resolveAbandon } from '#engine/requestHandling/resolveAbandon.ts';
-import type { GameRequest } from '#engine/requests/gameRequest.ts';
-import { RequestType } from '#engine/requests/requestType.ts';
-import { ErrorCode } from '#engine/result.ts';
+import type { RoundGameState } from '#engine/dataTypes/game/gameState.js';
+import { findPlayer } from '#engine/dataTypes/playerState/player.js';
+import { dealRound } from '#engine/dataTypes/table/roundLifecycle.js';
+import { startRound } from '#engine/reducers/gameSlice.js';
+import type { PhaseHandlingResult } from '#engine/requestHandling/phaseHandlingResult.js';
+import { resolveAbandon } from '#engine/requestHandling/resolveAbandon.js';
+import type { GameRequest } from '#engine/requests/gameRequest.js';
+import { RequestType } from '#engine/requests/requestType.js';
+import { ErrorCode } from '#engine/result.js';
 
 export function handleEndOfRoundPhase(
   state: RoundGameState,

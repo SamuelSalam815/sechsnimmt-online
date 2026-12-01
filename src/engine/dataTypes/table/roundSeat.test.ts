@@ -1,16 +1,16 @@
 import { describe, expect, test } from 'vitest';
-import { hideCard } from '#engine/dataTypes/cards/card.ts';
+import { hideCard } from '#engine/dataTypes/cards/card.js';
 import {
   createRound,
   type Round,
-} from '#engine/dataTypes/table/roundLifecycle.ts';
+} from '#engine/dataTypes/table/roundLifecycle.js';
 import {
   findCardInHand,
   listRoundSeats,
   playPickedCard,
-} from '#engine/dataTypes/table/roundSeat.ts';
-import { ErrorCode } from '#engine/result.ts';
-import { cardOf, seatOf } from '#testSupport/cards.ts';
+} from '#engine/dataTypes/table/roundSeat.js';
+import { ErrorCode } from '#engine/result.js';
+import { cardOf, seatOf } from '#testSupport/cards.js';
 
 const ace = cardOf(1);
 const other = cardOf(2);

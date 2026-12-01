@@ -5,10 +5,10 @@ import {
   getPenalty,
   getPenaltyTotal,
   hideCard,
-} from '#engine/dataTypes/cards/card.ts';
-import { getDeckFaceValues } from '#engine/dataTypes/cards/deck.ts';
-import { ErrorCode } from '#engine/result.ts';
-import { cardOf } from '#testSupport/cards.ts';
+} from '#engine/dataTypes/cards/card.js';
+import { getDeckFaceValues } from '#engine/dataTypes/cards/deck.js';
+import { ErrorCode } from '#engine/result.js';
+import { cardOf } from '#testSupport/cards.js';
 
 describe('createCards', () => {
   test('gives the cards in the order of the face values', () => {

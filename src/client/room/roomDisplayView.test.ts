@@ -4,8 +4,8 @@ import {
   isAwaitingOwnReady,
   listPlayerRows,
   roomStatusText,
-} from '#client/room/roomDisplayView.ts';
-import type { RoomView } from '#server/roomStore/roomSlice.ts';
+} from '#client/room/roomDisplayView.js';
+import type { RoomView } from '#server/roomStore/roomSlice.js';
 
 const roomView: RoomView = {
   gameStarted: false,

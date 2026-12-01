@@ -1,10 +1,10 @@
-import type { GameRules } from '#engine/dataTypes/game/gameRules.ts';
+import type { GameRules } from '#engine/dataTypes/game/gameRules.js';
 import {
   type GameStateVersion,
   INITIAL_GAME_STATE_VERSION,
-} from '#engine/dataTypes/game/gameStateVersion.ts';
-import type { Players } from '#engine/dataTypes/playerState/player.ts';
-import type { Round } from '#engine/dataTypes/table/roundLifecycle.ts';
+} from '#engine/dataTypes/game/gameStateVersion.js';
+import type { Players } from '#engine/dataTypes/playerState/player.js';
+import type { Round } from '#engine/dataTypes/table/roundLifecycle.js';
 
 export enum GamePhase {
   PreStart = 'preStart',

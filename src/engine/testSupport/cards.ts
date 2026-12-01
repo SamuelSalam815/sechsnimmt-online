@@ -3,15 +3,15 @@ import {
   type Card,
   createCards,
   type HandCard,
-} from '#engine/dataTypes/cards/card.ts';
-import { type Deck, getDeckFaceValues } from '#engine/dataTypes/cards/deck.ts';
-import type { PlayerId } from '#engine/dataTypes/playerState/player.ts';
+} from '#engine/dataTypes/cards/card.js';
+import { type Deck, getDeckFaceValues } from '#engine/dataTypes/cards/deck.js';
+import type { PlayerId } from '#engine/dataTypes/playerState/player.js';
 import {
   createRoundSeat,
   type RoundSeat,
-} from '#engine/dataTypes/table/roundSeat.ts';
-import type { Row } from '#engine/dataTypes/table/row.ts';
-import type { CardPlacementPayload } from '#engine/reducers/gameSlice.ts';
+} from '#engine/dataTypes/table/roundSeat.js';
+import type { Row } from '#engine/dataTypes/table/row.js';
+import type { CardPlacementPayload } from '#engine/reducers/gameSlice.js';
 
 const standardDeck = new Map(
   createCards(getDeckFaceValues()).map((card) => [card.faceValue, card]),

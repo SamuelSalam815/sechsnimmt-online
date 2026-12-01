@@ -1,12 +1,12 @@
 import { randomUUID } from 'node:crypto';
 import { type Response, Router } from 'express';
 import type { Logger } from 'pino';
-import { RequestType } from '#engine/requests/requestType.ts';
-import { buildShuffledDeck } from '#engine/shuffledDeck.ts';
+import { RequestType } from '#engine/requests/requestType.js';
+import { buildShuffledDeck } from '#engine/shuffledDeck.js';
 import {
   createRoomStore,
   type StreamEvent,
-} from '#server/roomStore/roomStore.ts';
+} from '#server/roomStore/roomStore.js';
 import {
   closeStream,
   expireGraceTimer,
@@ -17,7 +17,7 @@ import {
   type PlayerRequestType,
   type RoomReply,
   requestPlayerChoice,
-} from '#server/roomStore/roomThunks.ts';
+} from '#server/roomStore/roomThunks.js';
 
 // Long enough for a page reload or a short drop of the network.
 const GRACE_PERIOD_MILLISECONDS = 30_000;

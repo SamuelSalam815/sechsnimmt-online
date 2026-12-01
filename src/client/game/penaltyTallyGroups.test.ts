@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest';
-import { groupPenaltyTallies } from '#client/game/penaltyTallyGroups.ts';
+import { groupPenaltyTallies } from '#client/game/penaltyTallyGroups.js';
 
 test('a penalty of 3 or less is one group of strokes', () => {
   expect(groupPenaltyTallies(1)).toEqual([['stroke']]);

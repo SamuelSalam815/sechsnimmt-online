@@ -1,7 +1,7 @@
 import { describe, expect, test } from 'vitest';
-import { createCards, hideCard } from '#engine/dataTypes/cards/card.ts';
-import { getDeckFaceValues } from '#engine/dataTypes/cards/deck.ts';
-import { STANDARD_GAME_RULES } from '#engine/dataTypes/game/gameRules.ts';
+import { createCards, hideCard } from '#engine/dataTypes/cards/card.js';
+import { getDeckFaceValues } from '#engine/dataTypes/cards/deck.js';
+import { STANDARD_GAME_RULES } from '#engine/dataTypes/game/gameRules.js';
 import {
   createRound,
   dealRound,
@@ -12,10 +12,10 @@ import {
   hideOtherHands,
   type Round,
   wouldEveryOtherSeatHavePicked,
-} from '#engine/dataTypes/table/roundLifecycle.ts';
-import { listRoundSeats } from '#engine/dataTypes/table/roundSeat.ts';
-import { ErrorCode } from '#engine/result.ts';
-import { cardOf, rowOf, seatOf } from '#testSupport/cards.ts';
+} from '#engine/dataTypes/table/roundLifecycle.js';
+import { listRoundSeats } from '#engine/dataTypes/table/roundSeat.js';
+import { ErrorCode } from '#engine/result.js';
+import { cardOf, rowOf, seatOf } from '#testSupport/cards.js';
 
 const aceOfAda = cardOf(1);
 const otherOfAda = cardOf(2);

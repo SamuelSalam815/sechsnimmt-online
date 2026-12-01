@@ -9,12 +9,12 @@ import {
   sessionEnded,
   sessionStarted,
   streamOpened,
-} from '#client/store/clientStore.ts';
-import { advanceGame } from '#engine/advanceGame.ts';
-import { GamePhase } from '#engine/dataTypes/game/gameState.ts';
-import { initialRootState } from '#engine/store.ts';
-import type { RoomView } from '#server/roomStore/roomSlice.ts';
-import { startGameRequest } from '#testSupport/requests.ts';
+} from '#client/store/clientStore.js';
+import { advanceGame } from '#engine/advanceGame.js';
+import { GamePhase } from '#engine/dataTypes/game/gameState.js';
+import { initialRootState } from '#engine/store.js';
+import type { RoomView } from '#server/roomStore/roomSlice.js';
+import { startGameRequest } from '#testSupport/requests.js';
 
 const adaSession: Session = { clientToken: 'token-a', playerId: 'a' };
 

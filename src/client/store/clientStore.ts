@@ -4,14 +4,14 @@ import {
   createSlice,
   type UnknownAction,
 } from '@reduxjs/toolkit';
-import type { PlayerId } from '#engine/dataTypes/playerState/player.ts';
-import type { AppliedAction } from '#engine/reducers/history.ts';
+import type { PlayerId } from '#engine/dataTypes/playerState/player.js';
+import type { AppliedAction } from '#engine/reducers/history.js';
 import {
   initialRootState,
   type RootState,
   rootReducer,
-} from '#engine/store.ts';
-import type { RoomView } from '#server/roomStore/roomSlice.ts';
+} from '#engine/store.js';
+import type { RoomView } from '#server/roomStore/roomSlice.js';
 
 export interface Session {
   clientToken: string;

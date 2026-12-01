@@ -1,15 +1,15 @@
 // Test support. It checks the properties of a game state that no rule
 // computes. A check of the phase, the scores or the player count would restate
 // the rules, which the examples of the request handling tests carry instead.
-import type { HandCard } from '#engine/dataTypes/cards/card.ts';
+import type { HandCard } from '#engine/dataTypes/cards/card.js';
 import {
   assertRoundInProgress,
   GamePhase,
   type GameState,
   type RoundGameState,
-} from '#engine/dataTypes/game/gameState.ts';
-import { listRoundSeats } from '#engine/dataTypes/table/roundSeat.ts';
-import { type GameAction, gameSlice } from '#engine/reducers/gameSlice.ts';
+} from '#engine/dataTypes/game/gameState.js';
+import { listRoundSeats } from '#engine/dataTypes/table/roundSeat.js';
+import { type GameAction, gameSlice } from '#engine/reducers/gameSlice.js';
 
 // Each card of the round in its one place: a hand, a row or a penalty pile.
 export function listCardsOfRound(state: GameState): HandCard[] {

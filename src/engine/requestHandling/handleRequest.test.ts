@@ -1,15 +1,15 @@
 import { expect, test } from 'vitest';
-import { GamePhase } from '#engine/dataTypes/game/gameState.ts';
-import { createRound } from '#engine/dataTypes/table/roundLifecycle.ts';
-import { pickCard } from '#engine/reducers/gameSlice.ts';
-import type { AppliedAction } from '#engine/reducers/history.ts';
-import { handleRequest } from '#engine/requestHandling/handleRequest.ts';
-import type { GameRequest } from '#engine/requests/gameRequest.ts';
-import { RequestType } from '#engine/requests/requestType.ts';
-import { ErrorCode } from '#engine/result.ts';
-import { cardOf, seatOf } from '#testSupport/cards.ts';
-import { playersOf, roundGameStateOf } from '#testSupport/gameStates.ts';
-import { startGameRequest } from '#testSupport/requests.ts';
+import { GamePhase } from '#engine/dataTypes/game/gameState.js';
+import { createRound } from '#engine/dataTypes/table/roundLifecycle.js';
+import { pickCard } from '#engine/reducers/gameSlice.js';
+import type { AppliedAction } from '#engine/reducers/history.js';
+import { handleRequest } from '#engine/requestHandling/handleRequest.js';
+import type { GameRequest } from '#engine/requests/gameRequest.js';
+import { RequestType } from '#engine/requests/requestType.js';
+import { ErrorCode } from '#engine/result.js';
+import { cardOf, seatOf } from '#testSupport/cards.js';
+import { playersOf, roundGameStateOf } from '#testSupport/gameStates.js';
+import { startGameRequest } from '#testSupport/requests.js';
 
 const card = cardOf(1);
 const action = pickCard({ playerId: 'a', cardId: card.id });

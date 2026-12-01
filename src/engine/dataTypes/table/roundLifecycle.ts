@@ -1,15 +1,15 @@
-import { type CardId, hideCard } from '#engine/dataTypes/cards/card.ts';
-import { type Deck, drawCardsFromDeck } from '#engine/dataTypes/cards/deck.ts';
-import type { PlayerId } from '#engine/dataTypes/playerState/player.ts';
+import { type CardId, hideCard } from '#engine/dataTypes/cards/card.js';
+import { type Deck, drawCardsFromDeck } from '#engine/dataTypes/cards/deck.js';
+import type { PlayerId } from '#engine/dataTypes/playerState/player.js';
 import {
   createRoundSeat,
   listRoundSeats,
   type RoundSeat,
   type RoundSeats,
   roundSeatsAdapter,
-} from '#engine/dataTypes/table/roundSeat.ts';
-import { createRow, type Row } from '#engine/dataTypes/table/row.ts';
-import { ErrorCode, lookup, type Result } from '#engine/result.ts';
+} from '#engine/dataTypes/table/roundSeat.js';
+import { createRow, type Row } from '#engine/dataTypes/table/row.js';
+import { ErrorCode, lookup, type Result } from '#engine/result.js';
 
 export const ROW_COUNT = 4;
 

@@ -1,5 +1,5 @@
-import { endSession, startSession } from '#client/connection/savedSession.ts';
-import type { ClientDispatch, Session } from '#client/store/clientStore.ts';
+import { endSession, startSession } from '#client/connection/savedSession.js';
+import type { ClientDispatch, Session } from '#client/store/clientStore.js';
 
 // Each function resolves when the server has answered: true when the server
 // accepted the request, false when it rejected it or could not be reached.

@@ -1,8 +1,8 @@
 import { expect, test } from 'vitest';
-import { COUNTDOWN_MILLISECONDS, chooseScreen } from '#client/screenChoice.ts';
-import type { ClientState } from '#client/store/clientStore.ts';
-import { initialRootState } from '#engine/store.ts';
-import type { RoomView } from '#server/roomStore/roomSlice.ts';
+import { COUNTDOWN_MILLISECONDS, chooseScreen } from '#client/screenChoice.js';
+import type { ClientState } from '#client/store/clientStore.js';
+import { initialRootState } from '#engine/store.js';
+import type { RoomView } from '#server/roomStore/roomSlice.js';
 
 function roomViewOf(gameStarted: boolean): RoomView {
   return {

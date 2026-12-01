@@ -1,20 +1,20 @@
 import { describe, expect, test } from 'vitest';
-import { hideCard } from '#engine/dataTypes/cards/card.ts';
-import { STANDARD_GAME_RULES } from '#engine/dataTypes/game/gameRules.ts';
+import { hideCard } from '#engine/dataTypes/cards/card.js';
+import { STANDARD_GAME_RULES } from '#engine/dataTypes/game/gameRules.js';
 import {
   createRound,
   hideOtherHands,
-} from '#engine/dataTypes/table/roundLifecycle.ts';
+} from '#engine/dataTypes/table/roundLifecycle.js';
 import {
   pickCard,
   placeCard,
   startGame,
   startRound,
-} from '#engine/reducers/gameSlice.ts';
-import type { AppliedAction } from '#engine/reducers/history.ts';
-import { projectHistoryForViewer } from '#engine/reducers/historyProjection.ts';
-import { cardOf, placementOf, rowOf, seatOf } from '#testSupport/cards.ts';
-import { playersOf } from '#testSupport/gameStates.ts';
+} from '#engine/reducers/gameSlice.js';
+import type { AppliedAction } from '#engine/reducers/history.js';
+import { projectHistoryForViewer } from '#engine/reducers/historyProjection.js';
+import { cardOf, placementOf, rowOf, seatOf } from '#testSupport/cards.js';
+import { playersOf } from '#testSupport/gameStates.js';
 
 const round = createRound(
   [rowOf(50)],

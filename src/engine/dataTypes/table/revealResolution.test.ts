@@ -4,13 +4,13 @@ import {
   findRowIndexForCard,
   findRowIndexOfLargestPenalty,
   listRevealedCardsLowestFirst,
-} from '#engine/dataTypes/table/revealResolution.ts';
+} from '#engine/dataTypes/table/revealResolution.js';
 import {
   createRound,
   type Round,
-} from '#engine/dataTypes/table/roundLifecycle.ts';
-import { ErrorCode } from '#engine/result.ts';
-import { cardOf, rowOf, seatOf } from '#testSupport/cards.ts';
+} from '#engine/dataTypes/table/roundLifecycle.js';
+import { ErrorCode } from '#engine/result.js';
+import { cardOf, rowOf, seatOf } from '#testSupport/cards.js';
 
 // Ada picked 5, which fits no row, and Ben picked 25. Ada also holds 100, so
 // the round goes on after the reveal.

@@ -6,9 +6,9 @@ import {
   hasEnoughPlayers,
   hasReachedPenaltyLimit,
   type Player,
-} from '#engine/dataTypes/playerState/player.ts';
-import { ErrorCode } from '#engine/result.ts';
-import { cardOf } from '#testSupport/cards.ts';
+} from '#engine/dataTypes/playerState/player.js';
+import { ErrorCode } from '#engine/result.js';
+import { cardOf } from '#testSupport/cards.js';
 
 const players = createPlayers([
   { id: 'a', name: 'Ada' },

@@ -1,14 +1,14 @@
-import type { RoundGameState } from '#engine/dataTypes/game/gameState.ts';
+import type { RoundGameState } from '#engine/dataTypes/game/gameState.js';
 import {
   hasEnoughPlayers,
   type PlayerId,
-} from '#engine/dataTypes/playerState/player.ts';
+} from '#engine/dataTypes/playerState/player.js';
 import {
   abandonGame,
   endGame,
   type GameAction,
-} from '#engine/reducers/gameSlice.ts';
-import { applyActions } from '#engine/requestHandling/applyActions.ts';
+} from '#engine/reducers/gameSlice.js';
+import { applyActions } from '#engine/requestHandling/applyActions.js';
 
 export function resolveAbandon(
   state: RoundGameState,

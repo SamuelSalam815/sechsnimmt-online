@@ -2,12 +2,12 @@ import {
   type Card,
   checkCardNotHidden,
   getPenaltyTotal,
-} from '#engine/dataTypes/cards/card.ts';
-import type { PlayerId } from '#engine/dataTypes/playerState/player.ts';
-import type { Round } from '#engine/dataTypes/table/roundLifecycle.ts';
-import { listRoundSeats } from '#engine/dataTypes/table/roundSeat.ts';
-import { getLastCardOfRow, type Row } from '#engine/dataTypes/table/row.ts';
-import { ErrorCode, lookup, type Result } from '#engine/result.ts';
+} from '#engine/dataTypes/cards/card.js';
+import type { PlayerId } from '#engine/dataTypes/playerState/player.js';
+import type { Round } from '#engine/dataTypes/table/roundLifecycle.js';
+import { listRoundSeats } from '#engine/dataTypes/table/roundSeat.js';
+import { getLastCardOfRow, type Row } from '#engine/dataTypes/table/row.js';
+import { ErrorCode, lookup, type Result } from '#engine/result.js';
 
 export interface RevealedCard {
   readonly playerId: PlayerId;

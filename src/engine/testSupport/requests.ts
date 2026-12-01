@@ -1,11 +1,11 @@
 // Test support. It builds the requests that the tests of several phases send.
-import { STANDARD_GAME_RULES } from '#engine/dataTypes/game/gameRules.ts';
-import { INITIAL_GAME_STATE_VERSION } from '#engine/dataTypes/game/gameStateVersion.ts';
-import type { PlayerId } from '#engine/dataTypes/playerState/player.ts';
-import type { AbandonGameRequest } from '#engine/requests/abandonGameRequest.ts';
-import { RequestType } from '#engine/requests/requestType.ts';
-import type { StartGameRequest } from '#engine/requests/startGameRequest.ts';
-import { orderedDeck } from '#testSupport/cards.ts';
+import { STANDARD_GAME_RULES } from '#engine/dataTypes/game/gameRules.js';
+import { INITIAL_GAME_STATE_VERSION } from '#engine/dataTypes/game/gameStateVersion.js';
+import type { PlayerId } from '#engine/dataTypes/playerState/player.js';
+import type { AbandonGameRequest } from '#engine/requests/abandonGameRequest.js';
+import { RequestType } from '#engine/requests/requestType.js';
+import type { StartGameRequest } from '#engine/requests/startGameRequest.js';
+import { orderedDeck } from '#testSupport/cards.js';
 
 export const startGameRequest: StartGameRequest = {
   type: RequestType.StartGame,

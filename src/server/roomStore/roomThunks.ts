@@ -1,20 +1,20 @@
-import { STANDARD_GAME_RULES } from '#engine/dataTypes/game/gameRules.ts';
-import { GamePhase } from '#engine/dataTypes/game/gameState.ts';
-import { projectHistoryForViewer } from '#engine/reducers/historyProjection.ts';
-import type { GameRequest } from '#engine/requests/gameRequest.ts';
-import { RequestType } from '#engine/requests/requestType.ts';
+import { STANDARD_GAME_RULES } from '#engine/dataTypes/game/gameRules.js';
+import { GamePhase } from '#engine/dataTypes/game/gameState.js';
+import { projectHistoryForViewer } from '#engine/reducers/historyProjection.js';
+import type { GameRequest } from '#engine/requests/gameRequest.js';
+import { RequestType } from '#engine/requests/requestType.js';
 import {
   malformedBody,
   type ParsedRequestBody,
   parsedBody,
   readInteger,
   readString,
-} from '#server/infrastructure/requestBody.ts';
-import { applyEngineRequest } from '#server/roomStore/engineBridge.ts';
+} from '#server/infrastructure/requestBody.js';
+import { applyEngineRequest } from '#server/roomStore/engineBridge.js';
 import {
   streamClosed,
   streamOpened,
-} from '#server/roomStore/eventStreamSlice.ts';
+} from '#server/roomStore/eventStreamSlice.js';
 import {
   CODE_NAME_ADJECTIVES,
   findRoomPlayer,
@@ -28,8 +28,8 @@ import {
   playerUnready,
   type RoomState,
   selectRoomView,
-} from '#server/roomStore/roomSlice.ts';
-import type { RoomStoreState, RoomThunk } from '#server/roomStore/roomStore.ts';
+} from '#server/roomStore/roomSlice.js';
+import type { RoomStoreState, RoomThunk } from '#server/roomStore/roomStore.js';
 
 // The answer to an HTTP request. A request of a client is untrusted, so each
 // rejection names its status: 400 for a malformed body, 403 for an unknown

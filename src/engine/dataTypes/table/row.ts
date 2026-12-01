@@ -1,4 +1,4 @@
-import type { Card } from '#engine/dataTypes/cards/card.ts';
+import type { Card } from '#engine/dataTypes/cards/card.js';
 
 export interface Row {
   cards: Card[];

@@ -1,13 +1,13 @@
 import type { TypedStartListening } from '@reduxjs/toolkit';
-import { projectHistoryForViewer } from '#engine/reducers/historyProjection.ts';
-import { findViewerId, selectRoomView } from '#server/roomStore/roomSlice.ts';
+import { projectHistoryForViewer } from '#engine/reducers/historyProjection.js';
+import { findViewerId, selectRoomView } from '#server/roomStore/roomSlice.js';
 import type {
   RoomDispatch,
   RoomEffects,
   RoomStoreState,
   StreamEvent,
-} from '#server/roomStore/roomStore.ts';
-import { deal, isDealDue } from '#server/roomStore/roomThunks.ts';
+} from '#server/roomStore/roomStore.js';
+import { deal, isDealDue } from '#server/roomStore/roomThunks.js';
 
 export type RoomStartListening = TypedStartListening<
   RoomStoreState,

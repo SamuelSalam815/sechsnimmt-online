@@ -1,8 +1,8 @@
 import { expect, test } from 'vitest';
-import type { Deck } from '#engine/dataTypes/cards/deck.ts';
-import type { GameRules } from '#engine/dataTypes/game/gameRules.ts';
-import { cardOf } from '#testSupport/cards.ts';
-import { createGameTrace } from '#testSupport/gameTrace.ts';
+import type { Deck } from '#engine/dataTypes/cards/deck.js';
+import type { GameRules } from '#engine/dataTypes/game/gameRules.js';
+import { cardOf } from '#testSupport/cards.js';
+import { createGameTrace } from '#testSupport/gameTrace.js';
 
 // A game of 3 players with hands of 3 cards that ends at 15 penalties. Each
 // deal takes 3 × 3 + 4 = 13 cards.

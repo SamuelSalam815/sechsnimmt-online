@@ -1,11 +1,11 @@
 import { configureStore, type UnknownAction } from '@reduxjs/toolkit';
-import type { GameState } from '#engine/dataTypes/game/gameState.ts';
-import { gameSlice } from '#engine/reducers/gameSlice.ts';
+import type { GameState } from '#engine/dataTypes/game/gameState.js';
+import { gameSlice } from '#engine/reducers/gameSlice.js';
 import {
   type AppliedAction,
   appendToHistory,
   INITIAL_HISTORY,
-} from '#engine/reducers/history.ts';
+} from '#engine/reducers/history.js';
 
 export interface RootState {
   game: GameState;

@@ -1,18 +1,18 @@
 import pino from 'pino';
 import { describe, expect, test } from 'vitest';
-import { GamePhase } from '#engine/dataTypes/game/gameState.ts';
-import { createRound } from '#engine/dataTypes/table/roundLifecycle.ts';
-import { startRound } from '#engine/reducers/gameSlice.ts';
-import { projectHistoryForViewer } from '#engine/reducers/historyProjection.ts';
-import { RequestType } from '#engine/requests/requestType.ts';
-import { REDACTED_CLIENT_TOKEN } from '#server/infrastructure/logger.ts';
-import { engineActionsApplied } from '#server/roomStore/engineBridge.ts';
-import { selectRoomView } from '#server/roomStore/roomSlice.ts';
+import { GamePhase } from '#engine/dataTypes/game/gameState.js';
+import { createRound } from '#engine/dataTypes/table/roundLifecycle.js';
+import { startRound } from '#engine/reducers/gameSlice.js';
+import { projectHistoryForViewer } from '#engine/reducers/historyProjection.js';
+import { RequestType } from '#engine/requests/requestType.js';
+import { REDACTED_CLIENT_TOKEN } from '#server/infrastructure/logger.js';
+import { engineActionsApplied } from '#server/roomStore/engineBridge.js';
+import { selectRoomView } from '#server/roomStore/roomSlice.js';
 import {
   createRoomStore,
   type RoomStore,
   type StreamEvent,
-} from '#server/roomStore/roomStore.ts';
+} from '#server/roomStore/roomStore.js';
 import {
   closeStream,
   expireGraceTimer,
@@ -22,8 +22,8 @@ import {
   openStream,
   type PlayerRequestType,
   requestPlayerChoice,
-} from '#server/roomStore/roomThunks.ts';
-import { cardOf, orderedDeck, rowOf, seatOf } from '#testSupport/cards.ts';
+} from '#server/roomStore/roomThunks.js';
+import { cardOf, orderedDeck, rowOf, seatOf } from '#testSupport/cards.js';
 
 interface StreamWrite {
   readonly streamId: number;

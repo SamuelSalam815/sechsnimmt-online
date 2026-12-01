@@ -1,11 +1,11 @@
-import { pickRow } from '#client/connection/serverApi.ts';
-import { useRequestInFlight } from '#client/connection/useRequestInFlight.ts';
-import { CardView, EmptyCardSlot } from '#client/game/CardView.tsx';
-import { findRowPicker, listLastRevealCardIds } from '#client/game/gameView.ts';
-import type { Session } from '#client/store/clientStore.ts';
-import { useAppDispatch, useAppSelector } from '#client/store/hooks.ts';
-import { getPenaltyTotal } from '#engine/dataTypes/cards/card.ts';
-import type { RoundGameState } from '#engine/dataTypes/game/gameState.ts';
+import { pickRow } from '#client/connection/serverApi.js';
+import { useRequestInFlight } from '#client/connection/useRequestInFlight.js';
+import { CardView, EmptyCardSlot } from '#client/game/CardView.js';
+import { findRowPicker, listLastRevealCardIds } from '#client/game/gameView.js';
+import type { Session } from '#client/store/clientStore.js';
+import { useAppDispatch, useAppSelector } from '#client/store/hooks.js';
+import { getPenaltyTotal } from '#engine/dataTypes/cards/card.js';
+import type { RoundGameState } from '#engine/dataTypes/game/gameState.js';
 
 export function PlayArea({
   session,

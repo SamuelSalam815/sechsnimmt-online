@@ -8,11 +8,11 @@ import {
   MAX_PLAYER_COUNT,
   MIN_PLAYER_COUNT,
   type PlayerId,
-} from '#engine/dataTypes/playerState/player.ts';
+} from '#engine/dataTypes/playerState/player.js';
 import {
   streamClosed,
   streamOpened,
-} from '#server/roomStore/eventStreamSlice.ts';
+} from '#server/roomStore/eventStreamSlice.js';
 
 export interface RoomPlayer {
   // The secret that identifies the client of the player, also when it opens a

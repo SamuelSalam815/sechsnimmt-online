@@ -1,18 +1,18 @@
 import { assert, expect, test } from 'vitest';
-import { advanceGame } from '#engine/advanceGame.ts';
-import { STANDARD_GAME_RULES } from '#engine/dataTypes/game/gameRules.ts';
+import { advanceGame } from '#engine/advanceGame.js';
+import { STANDARD_GAME_RULES } from '#engine/dataTypes/game/gameRules.js';
 import {
   GamePhase,
   INITIAL_GAME_STATE,
-} from '#engine/dataTypes/game/gameState.ts';
-import { INITIAL_GAME_STATE_VERSION } from '#engine/dataTypes/game/gameStateVersion.ts';
-import { createRound } from '#engine/dataTypes/table/roundLifecycle.ts';
-import { listRoundSeats } from '#engine/dataTypes/table/roundSeat.ts';
-import { RequestType } from '#engine/requests/requestType.ts';
-import { ErrorCode } from '#engine/result.ts';
-import type { RootState } from '#engine/store.ts';
-import { cardOf, orderedDeck, rowOf, seatOf } from '#testSupport/cards.ts';
-import { playersOf, roundGameStateOf } from '#testSupport/gameStates.ts';
+} from '#engine/dataTypes/game/gameState.js';
+import { INITIAL_GAME_STATE_VERSION } from '#engine/dataTypes/game/gameStateVersion.js';
+import { createRound } from '#engine/dataTypes/table/roundLifecycle.js';
+import { listRoundSeats } from '#engine/dataTypes/table/roundSeat.js';
+import { RequestType } from '#engine/requests/requestType.js';
+import { ErrorCode } from '#engine/result.js';
+import type { RootState } from '#engine/store.js';
+import { cardOf, orderedDeck, rowOf, seatOf } from '#testSupport/cards.js';
+import { playersOf, roundGameStateOf } from '#testSupport/gameStates.js';
 
 const initialRootState: RootState = {
   game: INITIAL_GAME_STATE,

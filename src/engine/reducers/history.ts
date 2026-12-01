@@ -1,18 +1,18 @@
 import type { UnknownAction } from '@reduxjs/toolkit';
-import type { Card } from '#engine/dataTypes/cards/card.ts';
+import type { Card } from '#engine/dataTypes/cards/card.js';
 import {
   assertRoundInProgress,
   type GameState,
   INITIAL_GAME_STATE,
-} from '#engine/dataTypes/game/gameState.ts';
-import type { GameStateVersion } from '#engine/dataTypes/game/gameStateVersion.ts';
+} from '#engine/dataTypes/game/gameState.js';
+import type { GameStateVersion } from '#engine/dataTypes/game/gameStateVersion.js';
 import {
   type GameAction,
   gameSlice,
   placeCard,
   revealPickedCards,
   takeRow,
-} from '#engine/reducers/gameSlice.ts';
+} from '#engine/reducers/gameSlice.js';
 
 // An applied action with the old version of the game state, which the action
 // acted on, and the new version that the reducer produced from it. An action

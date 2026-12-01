@@ -1,14 +1,14 @@
 import { createAction, type UnknownAction } from '@reduxjs/toolkit';
-import type { GameAction } from '#engine/reducers/gameSlice.ts';
-import { handleRequest } from '#engine/requestHandling/handleRequest.ts';
-import type { GameRequest } from '#engine/requests/gameRequest.ts';
-import type { ErrorMessage } from '#engine/result.ts';
+import type { GameAction } from '#engine/reducers/gameSlice.js';
+import { handleRequest } from '#engine/requestHandling/handleRequest.js';
+import type { GameRequest } from '#engine/requests/gameRequest.js';
+import type { ErrorMessage } from '#engine/result.js';
 import {
   initialRootState,
   type RootState,
   rootReducer,
-} from '#engine/store.ts';
-import type { RoomThunk } from '#server/roomStore/roomStore.ts';
+} from '#engine/store.js';
+import type { RoomThunk } from '#server/roomStore/roomStore.js';
 
 // The actions of one request apply as one: a listener that ran between them
 // would see a state that the request handling did not plan for, for example a

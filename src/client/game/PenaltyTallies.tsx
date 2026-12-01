@@ -1,7 +1,7 @@
 import {
   groupPenaltyTallies,
   type TallyMark,
-} from '#client/game/penaltyTallyGroups.ts';
+} from '#client/game/penaltyTallyGroups.js';
 
 // In units of the view box. A wide gap between strokes and a wider gap
 // between groups keep 2 strokes apart from 3.

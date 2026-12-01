@@ -7,13 +7,13 @@ import {
   type UnknownAction,
 } from '@reduxjs/toolkit';
 import type { Logger } from 'pino';
-import type { Deck } from '#engine/dataTypes/cards/deck.ts';
-import type { AppliedAction } from '#engine/reducers/history.ts';
-import { actionLoggingMiddleware } from '#server/infrastructure/logger.ts';
-import { engineReducer } from '#server/roomStore/engineBridge.ts';
-import { eventStreamSlice } from '#server/roomStore/eventStreamSlice.ts';
-import { registerRoomListeners } from '#server/roomStore/roomListeners.ts';
-import { type RoomView, roomSlice } from '#server/roomStore/roomSlice.ts';
+import type { Deck } from '#engine/dataTypes/cards/deck.js';
+import type { AppliedAction } from '#engine/reducers/history.js';
+import { actionLoggingMiddleware } from '#server/infrastructure/logger.js';
+import { engineReducer } from '#server/roomStore/engineBridge.js';
+import { eventStreamSlice } from '#server/roomStore/eventStreamSlice.js';
+import { registerRoomListeners } from '#server/roomStore/roomListeners.js';
+import { type RoomView, roomSlice } from '#server/roomStore/roomSlice.js';
 
 // The I/O of a room. A room store reaches the world only through these, so a
 // test runs a room with fakes.

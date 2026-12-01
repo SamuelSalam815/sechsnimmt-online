@@ -2,9 +2,9 @@ import { describe, expect, test } from 'vitest';
 import {
   checkGameStart,
   STANDARD_GAME_RULES,
-} from '#engine/dataTypes/game/gameRules.ts';
-import { ErrorCode } from '#engine/result.ts';
-import { orderedDeck } from '#testSupport/cards.ts';
+} from '#engine/dataTypes/game/gameRules.js';
+import { ErrorCode } from '#engine/result.js';
+import { orderedDeck } from '#testSupport/cards.js';
 
 const ada = { id: 'a', name: 'Ada' };
 const ben = { id: 'b', name: 'Ben' };

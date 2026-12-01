@@ -1,35 +1,35 @@
 import { createSlice, type PayloadAction } from '@reduxjs/toolkit';
-import type { Card, CardId } from '#engine/dataTypes/cards/card.ts';
-import type { GameRules } from '#engine/dataTypes/game/gameRules.ts';
+import type { Card, CardId } from '#engine/dataTypes/cards/card.js';
+import type { GameRules } from '#engine/dataTypes/game/gameRules.js';
 import {
   assertRoundInProgress,
   GamePhase,
   type GameState,
   INITIAL_GAME_STATE,
   type RoundPhase,
-} from '#engine/dataTypes/game/gameState.ts';
+} from '#engine/dataTypes/game/gameState.js';
 import {
   majorVersionBump,
   minorVersionBump,
-} from '#engine/dataTypes/game/gameStateVersion.ts';
+} from '#engine/dataTypes/game/gameStateVersion.js';
 import {
   addPenaltyToPlayer,
   findPlayer,
   type PlayerId,
   type Players,
   playersAdapter,
-} from '#engine/dataTypes/playerState/player.ts';
-import type { RevealedCard } from '#engine/dataTypes/table/revealResolution.ts';
+} from '#engine/dataTypes/playerState/player.js';
+import type { RevealedCard } from '#engine/dataTypes/table/revealResolution.js';
 import {
   findRow,
   findSeat,
   type Round,
-} from '#engine/dataTypes/table/roundLifecycle.ts';
+} from '#engine/dataTypes/table/roundLifecycle.js';
 import {
   findHandCard,
   playPickedCard,
   roundSeatsAdapter,
-} from '#engine/dataTypes/table/roundSeat.ts';
+} from '#engine/dataTypes/table/roundSeat.js';
 
 export interface StartGamePayload {
   gameRules: GameRules;

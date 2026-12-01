@@ -1,14 +1,14 @@
 import { describe, expect, test } from 'vitest';
-import { GamePhase } from '#engine/dataTypes/game/gameState.ts';
-import { createRound } from '#engine/dataTypes/table/roundLifecycle.ts';
-import { endRound, placeCard } from '#engine/reducers/gameSlice.ts';
-import { cardOf, placementOf, rowOf, seatOf } from '#testSupport/cards.ts';
+import { GamePhase } from '#engine/dataTypes/game/gameState.js';
+import { createRound } from '#engine/dataTypes/table/roundLifecycle.js';
+import { endRound, placeCard } from '#engine/reducers/gameSlice.js';
+import { cardOf, placementOf, rowOf, seatOf } from '#testSupport/cards.js';
 import {
   applyActionsCheckingInvariants,
   assertGameStateInvariants,
   listCardsOfRound,
-} from '#testSupport/gameStateInvariants.ts';
-import { playersOf, roundGameStateOf } from '#testSupport/gameStates.ts';
+} from '#testSupport/gameStateInvariants.js';
+import { playersOf, roundGameStateOf } from '#testSupport/gameStates.js';
 
 const players = playersOf([
   { id: 'a', name: 'Ada' },

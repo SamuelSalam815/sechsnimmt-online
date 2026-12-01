@@ -1,4 +1,4 @@
-import { ErrorCode, fail, type Result, success } from '#engine/result.ts';
+import { ErrorCode, fail, type Result, success } from '#engine/result.js';
 
 // Identifies a card without revealing its face value.
 export type CardId = number;

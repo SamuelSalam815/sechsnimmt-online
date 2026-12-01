@@ -196,7 +196,8 @@ Open <http://localhost:3000> in two browser tabs to play with two players.
 Build the client and start the server in production mode. The server listens on port 3000 on all interfaces, so other machines in the network can join through the addresses that it logs.
 
 ```bash
-npm run host
+npm run host:node   # compiles the server to JavaScript and runs it with node
+npm run host:tsx    # runs the TypeScript server through tsx
 ```
 
 ## Usage

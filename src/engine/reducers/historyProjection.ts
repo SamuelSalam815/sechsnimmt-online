@@ -1,11 +1,11 @@
-import type { PlayerId } from '#engine/dataTypes/playerState/player.ts';
-import { hideOtherHands } from '#engine/dataTypes/table/roundLifecycle.ts';
+import type { PlayerId } from '#engine/dataTypes/playerState/player.js';
+import { hideOtherHands } from '#engine/dataTypes/table/roundLifecycle.js';
 import {
   type GameAction,
   startGame,
   startRound,
-} from '#engine/reducers/gameSlice.ts';
-import type { AppliedAction } from '#engine/reducers/history.ts';
+} from '#engine/reducers/gameSlice.js';
+import type { AppliedAction } from '#engine/reducers/history.js';
 
 // Each action is projected alone, so a part of the history projects to the same
 // part of the projected history.

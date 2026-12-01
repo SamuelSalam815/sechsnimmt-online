@@ -1,13 +1,13 @@
 import { assert, describe, expect, test } from 'vitest';
-import { STANDARD_GAME_RULES } from '#engine/dataTypes/game/gameRules.ts';
+import { STANDARD_GAME_RULES } from '#engine/dataTypes/game/gameRules.js';
 import {
   GamePhase,
   type GameState,
   INITIAL_GAME_STATE,
   type RoundGameState,
-} from '#engine/dataTypes/game/gameState.ts';
-import { createRound } from '#engine/dataTypes/table/roundLifecycle.ts';
-import { listRoundSeats } from '#engine/dataTypes/table/roundSeat.ts';
+} from '#engine/dataTypes/game/gameState.js';
+import { createRound } from '#engine/dataTypes/table/roundLifecycle.js';
+import { listRoundSeats } from '#engine/dataTypes/table/roundSeat.js';
 import {
   abandonGame,
   awaitCardPick,
@@ -22,9 +22,9 @@ import {
   startRound,
   takeRow,
   unpickCard,
-} from '#engine/reducers/gameSlice.ts';
-import { cardOf, placementOf, rowOf, seatOf } from '#testSupport/cards.ts';
-import { playersOf, roundGameStateOf } from '#testSupport/gameStates.ts';
+} from '#engine/reducers/gameSlice.js';
+import { cardOf, placementOf, rowOf, seatOf } from '#testSupport/cards.js';
+import { playersOf, roundGameStateOf } from '#testSupport/gameStates.js';
 
 const ada = { id: 'a', name: 'Ada' };
 const ben = { id: 'b', name: 'Ben' };

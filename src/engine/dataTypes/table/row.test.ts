@@ -3,8 +3,8 @@ import {
   createRow,
   getLastCardOfRow,
   isRowFull,
-} from '#engine/dataTypes/table/row.ts';
-import { cardOf, rowOf } from '#testSupport/cards.ts';
+} from '#engine/dataTypes/table/row.js';
+import { cardOf, rowOf } from '#testSupport/cards.js';
 
 describe('createRow and getLastCardOfRow', () => {
   test('start a row with one card, which is its last card', () => {

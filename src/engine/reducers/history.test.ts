@@ -1,7 +1,7 @@
 import { describe, expect, test } from 'vitest';
-import { STANDARD_GAME_RULES } from '#engine/dataTypes/game/gameRules.ts';
-import type { GameStateVersion } from '#engine/dataTypes/game/gameStateVersion.ts';
-import { createRound } from '#engine/dataTypes/table/roundLifecycle.ts';
+import { STANDARD_GAME_RULES } from '#engine/dataTypes/game/gameRules.js';
+import type { GameStateVersion } from '#engine/dataTypes/game/gameStateVersion.js';
+import { createRound } from '#engine/dataTypes/table/roundLifecycle.js';
 import {
   awaitCardPick,
   awaitRowPick,
@@ -11,15 +11,15 @@ import {
   revealPickedCards,
   startGame,
   takeRow,
-} from '#engine/reducers/gameSlice.ts';
+} from '#engine/reducers/gameSlice.js';
 import {
   type AppliedAction,
   appendToHistory,
   selectLastRevealEvents,
-} from '#engine/reducers/history.ts';
-import { initialRootState, rootReducer } from '#engine/store.ts';
-import { cardOf, placementOf, rowOf, seatOf } from '#testSupport/cards.ts';
-import { playersOf } from '#testSupport/gameStates.ts';
+} from '#engine/reducers/history.js';
+import { initialRootState, rootReducer } from '#engine/store.js';
+import { cardOf, placementOf, rowOf, seatOf } from '#testSupport/cards.js';
+import { playersOf } from '#testSupport/gameStates.js';
 
 const oldVersion: GameStateVersion = { sequence: 1, major: false };
 const newVersion: GameStateVersion = { sequence: 2, major: true };

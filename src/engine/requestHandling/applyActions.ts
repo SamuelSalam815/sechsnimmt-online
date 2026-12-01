@@ -1,8 +1,8 @@
 import {
   assertRoundInProgress,
   type RoundGameState,
-} from '#engine/dataTypes/game/gameState.ts';
-import { type GameAction, gameSlice } from '#engine/reducers/gameSlice.ts';
+} from '#engine/dataTypes/game/gameState.js';
+import { type GameAction, gameSlice } from '#engine/reducers/gameSlice.js';
 
 // The request handling foresees the outcome of the actions that it has made so
 // far through the reducer itself. A second copy of the rules could disagree

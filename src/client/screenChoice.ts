@@ -1,4 +1,4 @@
-import type { ClientState } from '#client/store/clientStore.ts';
+import type { ClientState } from '#client/store/clientStore.js';
 
 export const COUNTDOWN_MILLISECONDS = 3_000;
 

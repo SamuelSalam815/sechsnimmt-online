@@ -3,20 +3,20 @@ import {
   type CardId,
   checkCardNotHidden,
   getPenaltyTotal,
-} from '#engine/dataTypes/cards/card.ts';
+} from '#engine/dataTypes/cards/card.js';
 import {
   assertRoundInProgress,
   GamePhase,
   type GameState,
   INITIAL_GAME_STATE,
   type RoundGameState,
-} from '#engine/dataTypes/game/gameState.ts';
+} from '#engine/dataTypes/game/gameState.js';
 import type {
   PlayerId,
   Players,
-} from '#engine/dataTypes/playerState/player.ts';
-import { listRevealedCardsLowestFirst } from '#engine/dataTypes/table/revealResolution.ts';
-import { listRoundSeats } from '#engine/dataTypes/table/roundSeat.ts';
+} from '#engine/dataTypes/playerState/player.js';
+import { listRevealedCardsLowestFirst } from '#engine/dataTypes/table/revealResolution.js';
+import { listRoundSeats } from '#engine/dataTypes/table/roundSeat.js';
 import {
   gameSlice,
   placeCard,
@@ -24,11 +24,11 @@ import {
   startGame,
   startRound,
   takeRow,
-} from '#engine/reducers/gameSlice.ts';
+} from '#engine/reducers/gameSlice.js';
 import {
   type AppliedAction,
   selectLastRevealEvents,
-} from '#engine/reducers/history.ts';
+} from '#engine/reducers/history.js';
 
 export interface PlayerStatusRow {
   playerId: PlayerId;

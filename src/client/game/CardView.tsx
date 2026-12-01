@@ -1,5 +1,5 @@
-import { PenaltyTallies } from '#client/game/PenaltyTallies.tsx';
-import { type Card, getPenalty } from '#engine/dataTypes/cards/card.ts';
+import { PenaltyTallies } from '#client/game/PenaltyTallies.js';
+import { type Card, getPenalty } from '#engine/dataTypes/cards/card.js';
 
 function findPenaltyClassName(penalty: number): string {
   if (penalty >= 7) return 'card-penalty-high';

@@ -1,10 +1,10 @@
-import { GameLog } from '#client/game/GameLog.tsx';
-import { HandArea } from '#client/game/HandArea.tsx';
-import { PlayArea } from '#client/game/PlayArea.tsx';
-import { PlayerStatus } from '#client/game/PlayerStatus.tsx';
-import { StatusLine } from '#client/game/StatusLine.tsx';
-import { useAppSelector } from '#client/store/hooks.ts';
-import { GamePhase } from '#engine/dataTypes/game/gameState.ts';
+import { GameLog } from '#client/game/GameLog.js';
+import { HandArea } from '#client/game/HandArea.js';
+import { PlayArea } from '#client/game/PlayArea.js';
+import { PlayerStatus } from '#client/game/PlayerStatus.js';
+import { StatusLine } from '#client/game/StatusLine.js';
+import { useAppSelector } from '#client/store/hooks.js';
+import { GamePhase } from '#engine/dataTypes/game/gameState.js';
 
 export function GameDisplay() {
   const session = useAppSelector((state) => state.session);

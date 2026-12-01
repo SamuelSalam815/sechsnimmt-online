@@ -1,25 +1,25 @@
 import { expect, test } from 'vitest';
-import { STANDARD_GAME_RULES } from '#engine/dataTypes/game/gameRules.ts';
+import { STANDARD_GAME_RULES } from '#engine/dataTypes/game/gameRules.js';
 import {
   GamePhase,
   type RoundGameState,
-} from '#engine/dataTypes/game/gameState.ts';
-import { INITIAL_GAME_STATE_VERSION } from '#engine/dataTypes/game/gameStateVersion.ts';
+} from '#engine/dataTypes/game/gameState.js';
+import { INITIAL_GAME_STATE_VERSION } from '#engine/dataTypes/game/gameStateVersion.js';
 import {
   createRound,
   dealRound,
-} from '#engine/dataTypes/table/roundLifecycle.ts';
+} from '#engine/dataTypes/table/roundLifecycle.js';
 import {
   abandonGame,
   endGame,
   startRound,
-} from '#engine/reducers/gameSlice.ts';
-import { handleEndOfRoundPhase } from '#engine/requestHandling/handleEndOfRoundPhase.ts';
-import { RequestType } from '#engine/requests/requestType.ts';
-import { ErrorCode } from '#engine/result.ts';
-import { orderedDeck } from '#testSupport/cards.ts';
-import { playersOf, roundGameStateOf } from '#testSupport/gameStates.ts';
-import { abandonRequest, startGameRequest } from '#testSupport/requests.ts';
+} from '#engine/reducers/gameSlice.js';
+import { handleEndOfRoundPhase } from '#engine/requestHandling/handleEndOfRoundPhase.js';
+import { RequestType } from '#engine/requests/requestType.js';
+import { ErrorCode } from '#engine/result.js';
+import { orderedDeck } from '#testSupport/cards.js';
+import { playersOf, roundGameStateOf } from '#testSupport/gameStates.js';
+import { abandonRequest, startGameRequest } from '#testSupport/requests.js';
 
 function endOfRound(): RoundGameState {
   return roundGameStateOf(

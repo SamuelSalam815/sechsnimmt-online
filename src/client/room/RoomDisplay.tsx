@@ -1,16 +1,16 @@
-import { getReady, getUnready } from '#client/connection/serverApi.ts';
-import { useRequestInFlight } from '#client/connection/useRequestInFlight.ts';
-import { MiniWindow } from '#client/MiniWindow.tsx';
+import { getReady, getUnready } from '#client/connection/serverApi.js';
+import { useRequestInFlight } from '#client/connection/useRequestInFlight.js';
+import { MiniWindow } from '#client/MiniWindow.js';
 import {
   COUNTDOWN_STEP_MILLISECONDS,
   countdownText,
   isAwaitingOwnReady,
   listPlayerRows,
   roomStatusText,
-} from '#client/room/roomDisplayView.ts';
-import type { Session } from '#client/store/clientStore.ts';
-import { useAppDispatch, useAppSelector } from '#client/store/hooks.ts';
-import { useCountdownClock } from '#client/useCountdownClock.ts';
+} from '#client/room/roomDisplayView.js';
+import type { Session } from '#client/store/clientStore.js';
+import { useAppDispatch, useAppSelector } from '#client/store/hooks.js';
+import { useCountdownClock } from '#client/useCountdownClock.js';
 
 export function RoomDisplay() {
   const dispatch = useAppDispatch();

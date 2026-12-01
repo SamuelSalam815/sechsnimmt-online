@@ -1,15 +1,15 @@
-import type { RoundGameState } from '#engine/dataTypes/game/gameState.ts';
+import type { RoundGameState } from '#engine/dataTypes/game/gameState.js';
 import {
   hasReachedPenaltyLimit,
   type PlayerId,
-} from '#engine/dataTypes/playerState/player.ts';
+} from '#engine/dataTypes/playerState/player.js';
 import {
   findCardForRowPick,
   findRowIndexForCard,
   listRevealedCardsLowestFirst,
-} from '#engine/dataTypes/table/revealResolution.ts';
-import { everyHandIsEmpty } from '#engine/dataTypes/table/roundLifecycle.ts';
-import { isRowFull } from '#engine/dataTypes/table/row.ts';
+} from '#engine/dataTypes/table/revealResolution.js';
+import { everyHandIsEmpty } from '#engine/dataTypes/table/roundLifecycle.js';
+import { isRowFull } from '#engine/dataTypes/table/row.js';
 import {
   awaitCardPick,
   awaitRowPick,
@@ -19,8 +19,8 @@ import {
   placeCard,
   revealPickedCards,
   takeRow,
-} from '#engine/reducers/gameSlice.ts';
-import { applyActions } from '#engine/requestHandling/applyActions.ts';
+} from '#engine/reducers/gameSlice.js';
+import { applyActions } from '#engine/requestHandling/applyActions.js';
 
 export function resolveReveal(state: RoundGameState): GameAction[] {
   const revealAction = revealPickedCards({

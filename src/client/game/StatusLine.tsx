@@ -2,11 +2,11 @@ import {
   countRounds,
   isWaitingForOtherPicks,
   statusLineText,
-} from '#client/game/gameView.ts';
-import { MiniWindow } from '#client/MiniWindow.tsx';
-import type { Session } from '#client/store/clientStore.ts';
-import { useAppSelector } from '#client/store/hooks.ts';
-import type { RoundGameState } from '#engine/dataTypes/game/gameState.ts';
+} from '#client/game/gameView.js';
+import { MiniWindow } from '#client/MiniWindow.js';
+import type { Session } from '#client/store/clientStore.js';
+import { useAppSelector } from '#client/store/hooks.js';
+import type { RoundGameState } from '#engine/dataTypes/game/gameState.js';
 
 export function StatusLine({
   session,

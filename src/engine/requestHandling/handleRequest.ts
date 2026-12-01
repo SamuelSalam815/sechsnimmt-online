@@ -1,13 +1,13 @@
-import { GamePhase, type GameState } from '#engine/dataTypes/game/gameState.ts';
-import type { AppliedAction } from '#engine/reducers/history.ts';
-import { handleCardPickPhase } from '#engine/requestHandling/handleCardPickPhase.ts';
-import { handleEndOfRoundPhase } from '#engine/requestHandling/handleEndOfRoundPhase.ts';
-import { handleGameOverPhase } from '#engine/requestHandling/handleGameOverPhase.ts';
-import { handlePreStartPhase } from '#engine/requestHandling/handlePreStartPhase.ts';
-import { handleRowPickPhase } from '#engine/requestHandling/handleRowPickPhase.ts';
-import type { PhaseHandlingResult } from '#engine/requestHandling/phaseHandlingResult.ts';
-import type { GameRequest } from '#engine/requests/gameRequest.ts';
-import { ErrorCode, fail, type Result, success } from '#engine/result.ts';
+import { GamePhase, type GameState } from '#engine/dataTypes/game/gameState.js';
+import type { AppliedAction } from '#engine/reducers/history.js';
+import { handleCardPickPhase } from '#engine/requestHandling/handleCardPickPhase.js';
+import { handleEndOfRoundPhase } from '#engine/requestHandling/handleEndOfRoundPhase.js';
+import { handleGameOverPhase } from '#engine/requestHandling/handleGameOverPhase.js';
+import { handlePreStartPhase } from '#engine/requestHandling/handlePreStartPhase.js';
+import { handleRowPickPhase } from '#engine/requestHandling/handleRowPickPhase.js';
+import type { PhaseHandlingResult } from '#engine/requestHandling/phaseHandlingResult.js';
+import type { GameRequest } from '#engine/requests/gameRequest.js';
+import { ErrorCode, fail, type Result, success } from '#engine/result.js';
 
 // The staleness check runs before every other check. A StaleRequest rejection
 // therefore says nothing about whether the request is otherwise good.

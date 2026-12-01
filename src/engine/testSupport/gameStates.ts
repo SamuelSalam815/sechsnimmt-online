@@ -1,35 +1,35 @@
 // Test support. It builds the game states that the tests of several layers
 // start from.
-import type { CardId } from '#engine/dataTypes/cards/card.ts';
-import { STANDARD_GAME_RULES } from '#engine/dataTypes/game/gameRules.ts';
+import type { CardId } from '#engine/dataTypes/cards/card.js';
+import { STANDARD_GAME_RULES } from '#engine/dataTypes/game/gameRules.js';
 import {
   GamePhase,
   type GameState,
   type RoundGameState,
   type RoundPhase,
-} from '#engine/dataTypes/game/gameState.ts';
+} from '#engine/dataTypes/game/gameState.js';
 import {
   type GameStateVersion,
   INITIAL_GAME_STATE_VERSION,
-} from '#engine/dataTypes/game/gameStateVersion.ts';
+} from '#engine/dataTypes/game/gameStateVersion.js';
 import {
   createPlayers,
   type PlayerId,
   type PlayerProfile,
   type Players,
-} from '#engine/dataTypes/playerState/player.ts';
+} from '#engine/dataTypes/playerState/player.js';
 import {
   createRound,
   hideOtherHands,
   type Round,
-} from '#engine/dataTypes/table/roundLifecycle.ts';
-import { listRoundSeats } from '#engine/dataTypes/table/roundSeat.ts';
+} from '#engine/dataTypes/table/roundLifecycle.js';
+import { listRoundSeats } from '#engine/dataTypes/table/roundSeat.js';
 import {
   revealPickedCards,
   startGame,
   startRound,
-} from '#engine/reducers/gameSlice.ts';
-import type { AppliedAction } from '#engine/reducers/history.ts';
+} from '#engine/reducers/gameSlice.js';
+import type { AppliedAction } from '#engine/reducers/history.js';
 
 export function playersOf(
   profiles: readonly PlayerProfile[],

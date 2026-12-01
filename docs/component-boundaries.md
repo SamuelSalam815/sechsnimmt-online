@@ -24,12 +24,22 @@ A reference says which component it belongs to, which is what a boundary rule
 has to see.
 Biome therefore bans `./**` and `../**`, and it can ban a reference.
 
-The specifier carries the extension, as in `#engine/dataTypes/cards/card.ts`.
-A mapping to `*.ts` alone would not serve `src/client`, which holds `.tsx`
-modules, and a mapping to a list of candidates does not help: Rollup resolves
-the first entry of the list and reports a failure instead of trying the next.
-One mapping per component therefore ends at `*`, and TypeScript needs
-`allowImportingTsExtensions` for the extension in the specifier.
+The specifier carries the extension of the compiled module, as in
+`#engine/dataTypes/cards/card.js`, even when the source is a `.ts` or `.tsx`
+module.
+`npm run start:node` runs the server as JavaScript that `tsc` compiles to
+`dist/server`, and `tsc` copies a specifier unchanged into its output.
+A `.ts` specifier would therefore point plain Node at a module that `dist`
+does not hold.
+TypeScript, Vite and tsx resolve a `.js` specifier to its `.ts` or `.tsx`
+source.
+A mapping to a list of candidates does not help: Rollup resolves the first
+entry of the list and reports a failure instead of trying the next.
+One mapping per component therefore ends at `*`.
+
+`#engine/*` and `#server/*` map to `dist/server` under the `compiled`
+condition and to `src` otherwise, so that only `npm run start:node` reaches
+the compiled modules.
 
 Test support reaches `src/engine/testSupport` as `#testSupport/*`.
 The same directory also answers to `#engine/testSupport/*`, which Biome bans,

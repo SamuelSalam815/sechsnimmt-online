@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { COUNTDOWN_MILLISECONDS } from '#client/screenChoice.ts';
+import { COUNTDOWN_MILLISECONDS } from '#client/screenChoice.js';
 
 // No store change marks a step of the countdown, so a timer renders again at
 // each step until the countdown ends.

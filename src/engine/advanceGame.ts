@@ -1,7 +1,7 @@
-import { handleRequest } from '#engine/requestHandling/handleRequest.ts';
-import type { GameRequest } from '#engine/requests/gameRequest.ts';
-import type { ErrorMessage } from '#engine/result.ts';
-import { type RootState, rootReducer } from '#engine/store.ts';
+import { handleRequest } from '#engine/requestHandling/handleRequest.js';
+import type { GameRequest } from '#engine/requests/gameRequest.js';
+import type { ErrorMessage } from '#engine/result.js';
+import { type RootState, rootReducer } from '#engine/store.js';
 
 export function advanceGame(
   state: RootState,

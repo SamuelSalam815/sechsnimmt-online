@@ -1,6 +1,6 @@
-import { COUNTDOWN_MILLISECONDS } from '#client/screenChoice.ts';
-import type { PlayerId } from '#engine/dataTypes/playerState/player.ts';
-import type { RoomView } from '#server/roomStore/roomSlice.ts';
+import { COUNTDOWN_MILLISECONDS } from '#client/screenChoice.js';
+import type { PlayerId } from '#engine/dataTypes/playerState/player.js';
+import type { RoomView } from '#server/roomStore/roomSlice.js';
 
 export const COUNTDOWN_STEP_MILLISECONDS = 1_000;
 

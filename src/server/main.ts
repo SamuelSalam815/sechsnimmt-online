@@ -1,12 +1,12 @@
 import { createServer } from 'node:http';
 import { networkInterfaces } from 'node:os';
 import express from 'express';
-import { builtClient, viteClient } from '#server/clientServing.ts';
+import { builtClient, viteClient } from '#server/clientServing.js';
 import {
   developmentLogger,
   productionLogger,
-} from '#server/infrastructure/logger.ts';
-import { roomRouter } from '#server/roomStore/roomRouter.ts';
+} from '#server/infrastructure/logger.js';
+import { roomRouter } from '#server/roomStore/roomRouter.js';
 
 const port = 3000;
 

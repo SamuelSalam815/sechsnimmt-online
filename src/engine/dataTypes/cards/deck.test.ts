@@ -2,8 +2,8 @@ import { describe, expect, test } from 'vitest';
 import {
   drawCardsFromDeck,
   getDeckFaceValues,
-} from '#engine/dataTypes/cards/deck.ts';
-import { cardOf } from '#testSupport/cards.ts';
+} from '#engine/dataTypes/cards/deck.js';
+import { cardOf } from '#testSupport/cards.js';
 
 describe('getDeckFaceValues', () => {
   test('gives the face values 1 to 104 in ascending order', () => {

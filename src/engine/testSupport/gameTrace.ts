@@ -1,30 +1,30 @@
 // Test support. It sends requests to the game and writes a trace of each
 // request and its response.
 import { assert, expect } from 'vitest';
-import { advanceGame } from '#engine/advanceGame.ts';
+import { advanceGame } from '#engine/advanceGame.js';
 import {
   type Card,
   checkCardNotHidden,
   getPenalty,
-} from '#engine/dataTypes/cards/card.ts';
-import type { Deck } from '#engine/dataTypes/cards/deck.ts';
-import type { GameRules } from '#engine/dataTypes/game/gameRules.ts';
+} from '#engine/dataTypes/cards/card.js';
+import type { Deck } from '#engine/dataTypes/cards/deck.js';
+import type { GameRules } from '#engine/dataTypes/game/gameRules.js';
 import {
   GamePhase,
   type GameState,
   type RoundGameState,
-} from '#engine/dataTypes/game/gameState.ts';
+} from '#engine/dataTypes/game/gameState.js';
 import type {
   PlayerId,
   PlayerProfile,
-} from '#engine/dataTypes/playerState/player.ts';
-import { listRevealedCardsLowestFirst } from '#engine/dataTypes/table/revealResolution.ts';
-import { findSeat } from '#engine/dataTypes/table/roundLifecycle.ts';
+} from '#engine/dataTypes/playerState/player.js';
+import { listRevealedCardsLowestFirst } from '#engine/dataTypes/table/revealResolution.js';
+import { findSeat } from '#engine/dataTypes/table/roundLifecycle.js';
 import {
   findCardInHand,
   listRoundSeats,
   type RoundSeat,
-} from '#engine/dataTypes/table/roundSeat.ts';
+} from '#engine/dataTypes/table/roundSeat.js';
 import {
   abandonGame,
   awaitCardPick,
@@ -40,17 +40,17 @@ import {
   startRound as startRoundAction,
   takeRow,
   unpickCard,
-} from '#engine/reducers/gameSlice.ts';
-import { projectHistoryForViewer } from '#engine/reducers/historyProjection.ts';
-import type { GameRequest } from '#engine/requests/gameRequest.ts';
-import { RequestType } from '#engine/requests/requestType.ts';
-import { initialRootState, type RootState } from '#engine/store.ts';
-import { cardOf } from '#testSupport/cards.ts';
+} from '#engine/reducers/gameSlice.js';
+import { projectHistoryForViewer } from '#engine/reducers/historyProjection.js';
+import type { GameRequest } from '#engine/requests/gameRequest.js';
+import { RequestType } from '#engine/requests/requestType.js';
+import { initialRootState, type RootState } from '#engine/store.js';
+import { cardOf } from '#testSupport/cards.js';
 import {
   assertGameStateInvariants,
   listCardsOfRound,
-} from '#testSupport/gameStateInvariants.ts';
-import { projectGameState } from '#testSupport/gameStates.ts';
+} from '#testSupport/gameStateInvariants.js';
+import { projectGameState } from '#testSupport/gameStates.js';
 
 // The face value and the card ID are both numbers, so the trace names each of
 // them.

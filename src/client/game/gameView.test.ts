@@ -11,14 +11,14 @@ import {
   listLeftPlayerNames,
   listPlayerStatusRows,
   statusLineText,
-} from '#client/game/gameView.ts';
-import { STANDARD_GAME_RULES } from '#engine/dataTypes/game/gameRules.ts';
+} from '#client/game/gameView.js';
+import { STANDARD_GAME_RULES } from '#engine/dataTypes/game/gameRules.js';
 import {
   assertRoundInProgress,
   type RoundGameState,
-} from '#engine/dataTypes/game/gameState.ts';
-import { createPlayers } from '#engine/dataTypes/playerState/player.ts';
-import { createRound } from '#engine/dataTypes/table/roundLifecycle.ts';
+} from '#engine/dataTypes/game/gameState.js';
+import { createPlayers } from '#engine/dataTypes/playerState/player.js';
+import { createRound } from '#engine/dataTypes/table/roundLifecycle.js';
 import {
   abandonGame,
   awaitCardPick,
@@ -31,14 +31,14 @@ import {
   startGame,
   startRound,
   takeRow,
-} from '#engine/reducers/gameSlice.ts';
-import { projectHistoryForViewer } from '#engine/reducers/historyProjection.ts';
+} from '#engine/reducers/gameSlice.js';
+import { projectHistoryForViewer } from '#engine/reducers/historyProjection.js';
 import {
   initialRootState,
   type RootState,
   rootReducer,
-} from '#engine/store.ts';
-import { cardOf, placementOf, rowOf, seatOf } from '#testSupport/cards.ts';
+} from '#engine/store.js';
+import { cardOf, placementOf, rowOf, seatOf } from '#testSupport/cards.js';
 
 function replay(...actions: UnknownAction[]): RootState {
   return actions.reduce(rootReducer, initialRootState);

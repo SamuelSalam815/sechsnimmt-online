@@ -1,7 +1,7 @@
 import { expect, test } from 'vitest';
-import { DECK_SIZE } from '#engine/dataTypes/cards/card.ts';
-import { getDeckFaceValues } from '#engine/dataTypes/cards/deck.ts';
-import { buildShuffledDeck } from '#engine/shuffledDeck.ts';
+import { DECK_SIZE } from '#engine/dataTypes/cards/card.js';
+import { getDeckFaceValues } from '#engine/dataTypes/cards/deck.js';
+import { buildShuffledDeck } from '#engine/shuffledDeck.js';
 
 test('a shuffled deck holds every face value once', () => {
   const faceValues = buildShuffledDeck().cards.map((card) => card.faceValue);

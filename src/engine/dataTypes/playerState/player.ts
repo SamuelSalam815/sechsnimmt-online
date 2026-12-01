@@ -1,6 +1,6 @@
 import { createEntityAdapter, type EntityState } from '@reduxjs/toolkit';
-import { type Card, getPenaltyTotal } from '#engine/dataTypes/cards/card.ts';
-import { ErrorCode, lookup, type Result } from '#engine/result.ts';
+import { type Card, getPenaltyTotal } from '#engine/dataTypes/cards/card.js';
+import { ErrorCode, lookup, type Result } from '#engine/result.js';
 
 // 6 nimmt! is a game for 2 players or more.
 export const MIN_PLAYER_COUNT = 2;

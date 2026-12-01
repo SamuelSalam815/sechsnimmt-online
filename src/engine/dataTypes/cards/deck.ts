@@ -1,4 +1,4 @@
-import { type Card, DECK_SIZE } from '#engine/dataTypes/cards/card.ts';
+import { type Card, DECK_SIZE } from '#engine/dataTypes/cards/card.js';
 
 // A particular shuffling of the cards.
 export interface Deck {

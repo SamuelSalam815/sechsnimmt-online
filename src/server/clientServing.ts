@@ -7,8 +7,8 @@ export interface ClientServing {
 
 export const builtClient: ClientServing = {
   async attach(app) {
-    // `npm run build` writes the client here.
-    app.use(express.static('dist'));
+    // `npm run build:client` writes the client here.
+    app.use(express.static('dist/client'));
   },
 };
 

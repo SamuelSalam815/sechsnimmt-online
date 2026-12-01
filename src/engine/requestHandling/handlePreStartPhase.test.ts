@@ -1,14 +1,14 @@
 import { expect, test } from 'vitest';
-import { STANDARD_GAME_RULES } from '#engine/dataTypes/game/gameRules.ts';
-import { INITIAL_GAME_STATE_VERSION } from '#engine/dataTypes/game/gameStateVersion.ts';
-import { createPlayers } from '#engine/dataTypes/playerState/player.ts';
-import { dealRound } from '#engine/dataTypes/table/roundLifecycle.ts';
-import { startGame } from '#engine/reducers/gameSlice.ts';
-import { handlePreStartPhase } from '#engine/requestHandling/handlePreStartPhase.ts';
-import { RequestType } from '#engine/requests/requestType.ts';
-import { ErrorCode } from '#engine/result.ts';
-import { orderedDeck } from '#testSupport/cards.ts';
-import { startGameRequest } from '#testSupport/requests.ts';
+import { STANDARD_GAME_RULES } from '#engine/dataTypes/game/gameRules.js';
+import { INITIAL_GAME_STATE_VERSION } from '#engine/dataTypes/game/gameStateVersion.js';
+import { createPlayers } from '#engine/dataTypes/playerState/player.js';
+import { dealRound } from '#engine/dataTypes/table/roundLifecycle.js';
+import { startGame } from '#engine/reducers/gameSlice.js';
+import { handlePreStartPhase } from '#engine/requestHandling/handlePreStartPhase.js';
+import { RequestType } from '#engine/requests/requestType.js';
+import { ErrorCode } from '#engine/result.js';
+import { orderedDeck } from '#testSupport/cards.js';
+import { startGameRequest } from '#testSupport/requests.js';
 
 test('handles the start game request with a start game action that deals the deck of the request', () => {
   const players = createPlayers(startGameRequest.players);
