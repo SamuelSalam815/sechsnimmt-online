@@ -21,7 +21,7 @@
     "build:server": "tsc -p tsconfig.server.json",
     "build:tsx": "npm run lint && tsc && npm run build:client",
     "build:node": "npm run build:tsx && npm run build:server",
-    "start:tsx": "NODE_ENV=production tsx src/server/main.ts",
+    "start:tsx": "NODE_ENV=production node --import tsx src/server/main.ts",
     "start:node": "NODE_ENV=production node --conditions=compiled dist/server/server/main.js",
     "host:tsx": "npm run build:tsx && npm run start:tsx",
     "host:node": "npm run build:node && npm run start:node",
