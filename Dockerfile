@@ -7,7 +7,13 @@ FROM base AS dev
 RUN apt-get update \
   && apt-get install -y --no-install-recommends git ca-certificates \
   && rm -rf /var/lib/apt/lists/*
+COPY --from=ghcr.io/astral-sh/uv:0.9.18 /uv /uvx /usr/local/bin/
 USER node
+# Serena serves the coding agents that run outside the container. uv also
+# installs the Python that Serena needs.
+ENV PATH="/home/node/.local/bin:${PATH}"
+RUN uv tool install serena-agent==2.1.0
+EXPOSE 9121
 
 FROM base AS build
 COPY package.json package-lock.json .npmrc ./
